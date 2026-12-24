@@ -8,3 +8,5 @@ DATA/app.db
 DATA/users.txt
 .streamlit/secrets.toml
 practice/
+DATA/app.db.backup*
+DATA/app.db.before_clean_*

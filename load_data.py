@@ -13,7 +13,7 @@ if __name__ == "__main__":
     try:
         create_user_table(conn)
 
-        csv_file = DATA_FOLDER / "raw.csv"
+        csv_file = DATA_FOLDER / ("raw" + ".csv")
 
         if csv_file.exists():
             load_csv(conn, csv_file)
